@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Visual Recap Skill preview</title>
+  <desc id="desc">A black and white sketch showing a diff turning into a visual recap with wireframes, file maps, and focused review tabs.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 36 L384 34 L390 486 L40 492 Z"/>
+    <path d="M444 36 L780 30 L786 320 L450 326 Z"/>
+    <path d="M834 36 L1166 30 L1172 560 L840 566 Z"/>
+    <path d="M382 220 C454 220, 474 220, 542 220"/>
+    <path d="M380 238 C456 244, 474 246, 542 240"/>
+    <path d="M786 360 C860 360, 912 360, 984 360"/>
+    <path d="M786 378 C862 384, 914 384, 986 378"/>
+    <path d="M518 220 L540 220 L526 202"/>
+    <path d="M964 360 L986 360 L972 344"/>
+  </g>
+  <g font-family="Comic Sans MS, Chalkboard SE, Marker Felt, sans-serif" fill="#111111">
+    <text x="60" y="82" font-size="28" font-weight="700">1. Start from the diff</text>
+    <text x="60" y="118" font-size="18">Read the real changed files.</text>
+    <text x="60" y="144" font-size="18">Capture routes, states, contracts,</text>
+    <text x="60" y="170" font-size="18">and the key implementation hunks.</text>
+    <rect x="66" y="214" width="286" height="210" fill="none" stroke="#111111" stroke-width="4"/>
+    <line x1="92" y1="246" x2="326" y2="246" stroke="#111111" stroke-width="3"/>
+    <line x1="92" y1="282" x2="326" y2="282" stroke="#111111" stroke-width="3"/>
+    <line x1="92" y1="318" x2="326" y2="318" stroke="#111111" stroke-width="3"/>
+    <line x1="92" y1="354" x2="326" y2="354" stroke="#111111" stroke-width="3"/>
+    <line x1="92" y1="390" x2="256" y2="390" stroke="#111111" stroke-width="3"/>
+
+    <text x="470" y="80" font-size="28" font-weight="700">2. Build the recap</text>
+    <text x="470" y="116" font-size="18">Summarize the change shape with:</text>
+    <text x="486" y="164" font-size="18">[wireframes]</text>
+    <text x="642" y="164" font-size="18">[file-tree]</text>
+    <text x="486" y="202" font-size="18">[api-endpoint]</text>
+    <text x="642" y="202" font-size="18">[data-model]</text>
+    <text x="486" y="240" font-size="18">[diff tabs]</text>
+    <text x="642" y="240" font-size="18">[review notes]</text>
+
+    <text x="858" y="80" font-size="28" font-weight="700">3. Review faster</text>
+    <text x="858" y="116" font-size="18">Give the reviewer the whole story</text>
+    <text x="858" y="142" font-size="18">before they open the raw diff.</text>
+    <rect x="860" y="188" width="284" height="304" fill="none" stroke="#111111" stroke-width="4"/>
+    <rect x="884" y="214" width="230" height="20" fill="none" stroke="#111111" stroke-width="3"/>
+    <rect x="884" y="258" width="102" height="88" fill="none" stroke="#111111" stroke-width="3"/>
+    <rect x="1002" y="258" width="112" height="88" fill="none" stroke="#111111" stroke-width="3"/>
+    <rect x="884" y="372" width="230" height="82" fill="none" stroke="#111111" stroke-width="3"/>
+    <text x="858" y="530" font-size="18">High-level first, key hunks second.</text>
+
+    <text x="62" y="548" font-size="26" font-weight="700">Best for:</text>
+    <text x="82" y="584" font-size="18">- multi-file PRs</text>
+    <text x="82" y="616" font-size="18">- UI changes with visible state changes</text>
+    <text x="420" y="584" font-size="18">- schema or API contract updates</text>
+    <text x="420" y="616" font-size="18">- refactors that need a review summary</text>
+
+    <text x="420" y="522" font-size="40" font-weight="700">Visual Recap Skill</text>
+    <text x="420" y="558" font-size="24">Turn a finished diff into a review artifact instead of a raw code dump.</text>
+  </g>
+</svg>
